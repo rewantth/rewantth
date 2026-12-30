@@ -197,9 +197,9 @@ stars      1
 **Public activity, last 13 weeks** <sub>(one square per day, darker means more)</sub>
 
 ```text
-mon  · · · · · · · · · ░ ░ · ·
-tue  · · · · · · · · · ░ · ░ ·
-wed  · · · · · · · · ░ · ░ ▒  
+mon  · · · · · · · · · ░ ░ · ░
+tue  · · · · · · · · · ░ · ░ █
+wed  · · · · · · · · ░ · ░ ▒ ·
 thu  · · · · · · · · ░ · ▒ ▒  
 fri  · · · · · · · ░ ░ ▒ ▒ ▒  
 sat  · · · · · · · ░ ░ ░ ▒ ▒  
@@ -219,14 +219,14 @@ CSS         █            10%
 
 | repository | about | language | updated |
 |---|---|---|---|
-| [cdsa-study-tracker](https://github.com/rewantth/cdsa-study-tracker) | Free, private, offline study tracker for the HTB SOC Analyst path and CDSA exam. No accounts, no tracking. | HTML | 2026-11-03 |
-| [Enterprise-Secure-Network-Packet-Tracer](https://github.com/rewantth/Enterprise-Secure-Network-Packet-Tracer) | Enterprise network simulation with VLANs, DHCP, DMZ DNS/Web, Edge routing, and Packet Tracer evidence | - | 2026-05-31 |
-| [SentinelTravel](https://github.com/rewantth/SentinelTravel) | - | JavaScript | 2026-05-03 |
-| [sentinelops-soc-console](https://github.com/rewantth/sentinelops-soc-console) | A cinematic full-stack SOC alert triage console with simulated alert ingestion, MITRE ATT&CK mapping, IP enrichment, case tracking, and real-time threat-market visualizations. | JavaScript | 2026-04-28 |
-| [phishguard-x](https://github.com/rewantth/phishguard-x) | - | Python | 2026-03-28 |
-| [x86-website](https://github.com/rewantth/x86-website) | - | HTML | 2025-03-23 |
+| [todo-app](https://github.com/rewantth/todo-app) | - | JavaScript | 2026-12-29 |
+| [python-todo](https://github.com/rewantth/python-todo) | - | Python | 2026-12-29 |
+| [OIBSIP](https://github.com/rewantth/OIBSIP) | - | CSS | 2026-12-29 |
+| [to-do-app](https://github.com/rewantth/to-do-app) | - | JavaScript | 2026-12-29 |
+| [sentinelops-soc-console](https://github.com/rewantth/sentinelops-soc-console) | A cinematic full-stack SOC alert triage console with simulated alert ingestion, MITRE ATT&CK mapping, IP enrichment, case tracking, and real-time threat-market visualizations. | JavaScript | 2026-12-29 |
+| [SentinelTravel](https://github.com/rewantth/SentinelTravel) | - | JavaScript | 2026-12-29 |
 
-<sub>This block is rebuilt every day by a small GitHub Action from public data only. Private repositories are never shown. Last refresh: 2026-12-29.</sub>
+<sub>This block is rebuilt every day by a small GitHub Action from public data only. Private repositories are never shown. Last refresh: 2026-12-30.</sub>
 <!-- stats:end -->
 
 </details>
