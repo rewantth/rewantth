@@ -200,8 +200,8 @@ stars      1
 mon  · · · · · · · · · ░ ░ · ░
 tue  · · · · · · · · · ░ · ░ █
 wed  · · · · · · · · ░ · ░ ▒ ░
-thu  · · · · · · · · ░ · ▒ ▒ ·
-fri  · · · · · · · · ░ ▒ ▒ ▒  
+thu  · · · · · · · · ░ · ▒ ▒ ░
+fri  · · · · · · · · ░ ▒ ▒ ▒ ·
 sat  · · · · · · · · ░ ░ ▒ ▒  
 sun  · · · · · · · · ░ ░ ▒ ▒  
 ```
@@ -226,7 +226,7 @@ CSS         █            10%
 | [sentinelops-soc-console](https://github.com/rewantth/sentinelops-soc-console) | A cinematic full-stack SOC alert triage console with simulated alert ingestion, MITRE ATT&CK mapping, IP enrichment, case tracking, and real-time threat-market visualizations. | JavaScript | 2026-12-29 |
 | [SentinelTravel](https://github.com/rewantth/SentinelTravel) | - | JavaScript | 2026-12-29 |
 
-<sub>This block is rebuilt every day by a small GitHub Action from public data only. Private repositories are never shown. Last refresh: 2026-12-31.</sub>
+<sub>This block is rebuilt every day by a small GitHub Action from public data only. Private repositories are never shown. Last refresh: 2027-01-01.</sub>
 <!-- stats:end -->
 
 </details>
